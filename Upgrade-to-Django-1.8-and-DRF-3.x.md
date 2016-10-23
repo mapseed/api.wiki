@@ -16,7 +16,7 @@ Our goal is to basically fix our unit tests using the latest Django 1.8 and DRF 
 Here is the status of the unit tests on our development branches:
 
 **`django18-drf3` branch**
-Running all tests should have the following results:
+Running all tests should have the following results, with the command `./manage.py test`:
 
 ```
 Ran 170 tests in 19.904s
@@ -24,7 +24,23 @@ Ran 170 tests in 19.904s
 FAILED (errors=25, failures=49)
 ```
 
-But it is probably best to start with running specific tests. The following section will detail how to zoom into a particular test by running it separately.
+and running only the tests on our views should produce the following results with the command `./manage.py test sa_api_v2.tests.test_views`:
+
+```
+Ran 93 tests in 17.916s
+
+FAILED (errors=24, failures=48)
+```
+
+and here we run all tests on our `TestPlaceInstanceView` view, with the command `./manage.py test sa_api_v2.tests.test_views:TestPlaceInstanceView`:
+
+```
+Ran 17 tests in 4.998s
+
+FAILED (errors=1, failures=4)
+```
+
+You should have the same number of error/failures. Note that these rates will go down as we fix more tests!
 
 # tips for running the unit tests:
 To run a specific unit test, in a specific class, you can use the nose test syntax for Django, as shown here: `./manage.py test sa_api_v2.tests.test_views:TestPlaceInstanceView.test_GET_response`
