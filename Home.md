@@ -11,3 +11,8 @@ Running tests that output to a file:
 ```
 ./manage.py test 2>&1 | tee test-output.txt
 ```
+
+Running tests that will stop on break points:
+```
+./manage.py test --pdb
+```
