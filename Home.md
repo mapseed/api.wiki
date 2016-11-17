@@ -14,5 +14,5 @@ Running tests that output to a file:
 
 Running tests that will stop on break points:
 ```
-./manage.py test --pdb
+./manage.py test -s
 ```
