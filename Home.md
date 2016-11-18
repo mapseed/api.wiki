@@ -13,6 +13,7 @@ Running tests that output to a file:
 ```
 
 Running tests that will stop on break points:
+(this is due a constraint based on our nose dependency, and breakpoints won't work with captures stdout/stderr either, like `2>&1` above):
 ```
 ./manage.py test -s
 ```
