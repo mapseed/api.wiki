@@ -17,3 +17,9 @@ Running tests that will stop on break points:
 ```
 ./manage.py test -s
 ```
+
+And to capture `print` statements in the console, update the verbosity flag:
+
+```
+./manage.py test -v 2
+```
